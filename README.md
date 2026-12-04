@@ -70,7 +70,7 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
   </td>
   <td width="50%" align="center">
     <a href="https://github.com/Daniel-Sandryhaila/Personal-CAD-Projects">
-      <img src="images/personal-cad.png" width="100%" alt="Personal CAD Projects">
+      <img src="images/personal-cad.jpg" width="100%" alt="Personal CAD Projects">
     </a><br>
     <b>Personal CAD Projects</b><br>
     Assemblies • Design • Exploded Views
