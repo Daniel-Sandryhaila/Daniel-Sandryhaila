@@ -14,6 +14,61 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
 * 🔬 I'm currently researching with the [UW Ram Accelerator](https://sites.uw.edu/ramaccelerator/)
 * 💬 Outside engineering, I love volleyball, soccer, and tennis
 
+## Featured Engineering Projects
+
+<table>
+<tr>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/UW-Solar-Vehicle">
+      <img src="images/Screenshot%202026-11-11%20005157%20-%20Copy.png" width="100%" alt="UW Solar Vehicle">
+    </a><br>
+    <b>UW Solar Vehicle</b><br>
+    CFD • FEA • Structural Testing
+  </td>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/UW-Ram-Accelerator">
+      <img src="images/ram-accelerator-cropped.jpg" width="100%" alt="UW Ram Accelerator">
+    </a><br>
+    <b>UW Ram Accelerator</b><br>
+    Hypersonic Propulsion • CAD • Machining
+  </td>
+</tr>
+
+<tr>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/UW-AISES-Rocketry">
+      <img src="images/AISESgroup.jpg" width="85%" alt="UW AISES Rocketry">
+    </a><br>
+    <b>UW AISES Rocketry</b><br>
+    Avionics • Aerodynamics • Composites
+  </td>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/Personal-CAD-Projects">
+      <img src="images/personal-cad.jpg" width="100%" alt="Personal CAD Projects">
+    </a><br>
+    <b>Personal CAD Projects</b><br>
+    Assemblies • Design • Exploded Views
+  </td>
+</tr>
+
+<tr>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/Propulsion-CFD">
+      <img src="images/propulsion_cfd_cropped_v3.png" width="85%" alt="Propulsion CFD">
+    </a><br>
+    <b>Propulsion CFD</b><br>
+    Propeller Design • Flow Analysis
+  </td>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/FEA-Projects">
+      <img src="images/Screenshot%202026-11-13%20135720%20-%20Copy.png" width="65%" alt="FEA Projects">
+    </a><br>
+    <b>FEA / Structural Analysis</b><br>
+    Stress • Simulation • Optimization
+  </td>
+</tr>
+</table>
+
 ### Engineering Skills
 
 **CAD & Simulation**
@@ -37,61 +92,4 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
   <a href="https://www.java.com/" target="_blank" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="48" height="48" /></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" /></a>&nbsp;
   <a href="https://www.arduino.cc/" target="_blank" title="Arduino IDE"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/arduino.png" alt="Arduino IDE" width="48" height="48" /></a>
-</p>
-
-
-## Featured Engineering Projects
-
-<table>
-<tr>
-  <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/UW-Solar-Vehicle">
-      <img src="images/Screenshot%202026-11-11%20005157%20-%20Copy.png" width="100%" alt="UW Solar Vehicle">
-    </a><br>
-    <b>UW Solar Vehicle</b><br>
-    CFD • FEA • Structural Testing
-  </td>
-  <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/UW-Ram-Accelerator">
-      <img src="images/IMG_1872.jpeg" width="100%" alt="UW Ram Accelerator">
-    </a><br>
-    <b>UW Ram Accelerator</b><br>
-    Hypersonic Propulsion • CAD • Machining
-  </td>
-</tr>
-
-<tr>
-  <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/UW-AISES-Rocketry">
-      <img src="images/AISESgroup.jpg" width="100%" alt="UW AISES Rocketry">
-    </a><br>
-    <b>UW AISES Rocketry</b><br>
-    Avionics • Aerodynamics • Composites
-  </td>
-  <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/Personal-CAD-Projects">
-      <img src="images/personal-cad.jpg" width="100%" alt="Personal CAD Projects">
-    </a><br>
-    <b>Personal CAD Projects</b><br>
-    Assemblies • Design • Exploded Views
-  </td>
-</tr>
-
-<tr>
-  <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/Propulsion-CFD">
-      <img src="images/propulsion_cfd_cropped_v3.png" width="100%" alt="Propulsion CFD">
-    </a><br>
-    <b>Propulsion CFD</b><br>
-    Propeller Design • Flow Analysis
-  </td>
-  <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/FEA-Projects">
-      <img src="images/Screenshot%202026-11-13%20135720%20-%20Copy.png" width="100%" alt="FEA Projects">
-    </a><br>
-    <b>FEA / Structural Analysis</b><br>
-    Stress • Simulation • Optimization
-  </td>
-</tr>
-</table>
 </p>
