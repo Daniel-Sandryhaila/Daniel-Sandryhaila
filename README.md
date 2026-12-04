@@ -25,7 +25,7 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
   <a href="https://www.autodesk.com/products/autocad/overview" target="_blank" title="AutoCAD"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/auto-cad.png" alt="AutoCAD" width="48" height="48" /></a>&nbsp;
   <a href="https://www.ansys.com/" target="_blank" title="ANSYS Fluent and Static Structural"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansys/ansys-original.svg" alt="ANSYS" width="48" height="48" /></a>&nbsp;
   <a href="https://altair.com/" target="_blank" title="Altair Inspire and HyperMesh"><img src="https://www.google.com/s2/favicons?domain=altair.com&amp;sz=128" alt="Altair" width="48" height="48" /></a>
-</p>
+
 
 <sub>SolidWorks · Onshape · Rhino 6 · AutoCAD · ANSYS Fluent / Static Structural · Altair Inspire / HyperMesh</sub>
 
@@ -39,15 +39,59 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
   <a href="https://www.arduino.cc/" target="_blank" title="Arduino IDE"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/arduino.png" alt="Arduino IDE" width="48" height="48" /></a>
 </p>
 
-### Engineering Highlights
 
-- **2026 American Solar Challenge:** First place nationally in class, 1,749 miles on solar power.
-- **2025 First Nations Launch:** Mars Challenge Grand Prize and Altitude Award.
-- **UW Ram Accelerator:** Hypersonic propulsion experiments reaching 1.4 km/s.
+## Featured Engineering Projects
 
-### Socials
+<table>
+<tr>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/UW-Solar-Vehicle">
+      <img src="images/Screenshot%202026-11-11%20005157%20-%20Copy.png" width="100%" alt="UW Solar Vehicle">
+    </a><br>
+    <b>UW Solar Vehicle</b><br>
+    CFD • FEA • Structural Testing
+  </td>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/UW-Ram-Accelerator">
+      <img src="images/IMG_1872.jpeg" width="100%" alt="UW Ram Accelerator">
+    </a><br>
+    <b>UW Ram Accelerator</b><br>
+    Hypersonic Propulsion • CAD • Machining
+  </td>
+</tr>
 
-<p align="left">
-  <a href="https://github.com/Daniel-Sandryhaila" target="_blank" title="GitHub"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" alt="GitHub" width="32" height="32" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/daniel-sandryhaila/" target="_blank" title="LinkedIn"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" alt="LinkedIn" width="32" height="32" /></a>
+<tr>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/UW-AISES-Rocketry">
+      <img src="images/AISESgroup.jpg" width="100%" alt="UW AISES Rocketry">
+    </a><br>
+    <b>UW AISES Rocketry</b><br>
+    Avionics • Aerodynamics • Composites
+  </td>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/Personal-CAD-Projects">
+      <img src="images/personal-cad.png" width="100%" alt="Personal CAD Projects">
+    </a><br>
+    <b>Personal CAD Projects</b><br>
+    Assemblies • Design • Exploded Views
+  </td>
+</tr>
+
+<tr>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/Propulsion-CFD">
+      <img src="images/propulsion_cfd_cropped_v3.png" width="100%" alt="Propulsion CFD">
+    </a><br>
+    <b>Propulsion CFD</b><br>
+    Propeller Design • Flow Analysis
+  </td>
+  <td width="50%" align="center">
+    <a href="https://github.com/Daniel-Sandryhaila/FEA-Projects">
+      <img src="images/Screenshot%202026-11-13%20135720%20-%20Copy.png" width="100%" alt="FEA Projects">
+    </a><br>
+    <b>FEA / Structural Analysis</b><br>
+    Stress • Simulation • Optimization
+  </td>
+</tr>
+</table>
 </p>
