@@ -1,4 +1,3 @@
-
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Daniel Sandryhaila
 ===========================================================================================================================================
 
@@ -8,6 +7,7 @@ Mechanical Engineering Undergraduate at the University of Washington
 Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
 
 * 🌍 I'm based in Seattle, WA, USA
+* 🌐 View my [Engineering Portfolio](https://daniel-sandryhaila.netlify.app/)
 * 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/daniel-sandryhaila/)
 * ✉️ You can contact me at [dan06@uw.edu](mailto:dan06@uw.edu)
 * 🚀 I'm currently working on [University of Washington Solar Car](https://www.svtuw.com/)
@@ -19,14 +19,14 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
 <table>
 <tr>
   <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/UW-Solar-Vehicle">
+    <a href="https://daniel-sandryhaila.netlify.app/#solar-car">
       <img src="images/Screenshot%202026-11-11%20005157%20-%20Copy.png" width="100%" alt="UW Solar Vehicle">
     </a><br>
     <b>UW Solar Vehicle</b><br>
     CFD • FEA • Structural Testing
   </td>
   <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/UW-Ram-Accelerator">
+    <a href="https://daniel-sandryhaila.netlify.app/#ram-lab">
       <img src="images/ram-accelerator-cropped.jpg" width="100%" alt="UW Ram Accelerator">
     </a><br>
     <b>UW Ram Accelerator</b><br>
@@ -36,14 +36,14 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
 
 <tr>
   <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/UW-AISES-Rocketry">
+    <a href="https://daniel-sandryhaila.netlify.app/#rocketry">
       <img src="images/AISESgroup.jpg" width="85%" alt="UW AISES Rocketry">
     </a><br>
     <b>UW AISES Rocketry</b><br>
     Avionics • Aerodynamics • Composites
   </td>
   <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/Personal-CAD-Projects">
+    <a href="https://daniel-sandryhaila.netlify.app/#cad-project">
       <img src="images/personal-cad.jpg" width="100%" alt="Personal CAD Projects">
     </a><br>
     <b>Personal CAD Projects</b><br>
@@ -53,7 +53,7 @@ Aerospace Researcher - Solar Car Engineer - Rocketry Engineer
 
 <tr>
   <td width="50%" align="center">
-    <a href="https://github.com/Daniel-Sandryhaila/Propulsion-CFD">
+    <a href="https://daniel-sandryhaila.netlify.app/#propulsion">
       <img src="images/propulsion_cfd_cropped_v3.png" width="85%" alt="Propulsion CFD">
     </a><br>
     <b>Propulsion CFD</b><br>
